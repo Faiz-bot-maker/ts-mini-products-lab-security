@@ -2,7 +2,7 @@
 
 Nama: Muhammad Faiz Fathurahman
 NIM: 12523032
-Repository GitHub: (belum di-push; isi URL repo setelah dibuat)
+Repository GitHub: https://github.com/Faiz-bot-maker/ts-security-lab-mini-products.git
 
 ## 1. Dependency audit
 Perintah yang dijalankan:
@@ -63,7 +63,7 @@ Penjelasan keamanan query database:
 
 ## 4. GitHub Actions
 URL workflow run:
-- (belum ada — belum di-push ke GitHub; isi setelah push)
+https://github.com/Faiz-bot-maker/ts-security-lab-mini-products.git
 
 Status dan langkah yang diperiksa:
 - Workflow `.github/workflows/security.yml` ("Security & Tests") memicu pada `push` dan `pull_request`.
