@@ -78,13 +78,8 @@ Alat:
 - opencode (model opencode/big-pickle)
 
 Pertanyaan/perintah yang diberikan:
-- "tolong kerjakan @LAPORAN_MAHASISWA.md, cek @PANDUAN_PRAKTIK.md terlebihdahulu" dan "isi aja @LAPORAN_MAHASISWA.md nya ubah karena belum terubah"
+- "tolong cek apa yang salah dengan sql ini @init.sql"
 
-Bagian yang digunakan:
-- Membantu membaca file proyek, menjalankan `bun test`/`bun audit`, memperbaiki XSS (`innerHTML` -> `textContent`), dan merangkum bukti ke laporan.
-
-Cara saya memverifikasi:
-- Menjalankan `bun test` dan `bun audit` sendiri; memeriksa isi file (`.gitignore`, `.env.example`, `compose.yaml`, `demo-credentials.txt`, workflow); memeriksa diff perubahan kode.
 
 ## Kesimpulan
 Apa batasan audit dependency dan pengujian otomatis?

@@ -1,1 +1,1 @@
-﻿# ts-security-lab-mini-products
+﻿# ts-mini-products-lab-security
